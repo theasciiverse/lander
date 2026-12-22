@@ -72,3 +72,9 @@ tick, keys, texts, explosion, scoring and bonuses.
 - `asciiverse/lander.toml`, `asciiverse/lander.md`: the catalog manifest
   and store page, as drafts for hub.
 - `PATCHES.md`: this file.
+
+- Windows ARM64 (aarch64-pc-windows-gnu, v1.0+20220820-av.2): the same Windows build,
+  cross-compiled on Linux with llvm-mingw 20261202 (pinned by sha256) beside
+  the x64 MinGW build. No source change.
+- macOS archives in v1.0+20220820-av.2 are carried over unchanged from v1.0+20220820-av.1 (Mac
+  runners oversubscribed; no Mac-side change).
